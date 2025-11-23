@@ -1,0 +1,33 @@
+Source: node-weekstart
+Section: javascript
+Priority: optional
+Maintainer: Debian Javascript Maintainers <pkg-javascript-devel@lists.alioth.debian.org>
+Uploaders: Jongmin Kim <jmkim@debian.org>
+Testsuite: autopkgtest-pkg-nodejs
+Build-Depends:
+ debhelper-compat (= 13)
+ , dh-sequence-nodejs
+ , dh-nodejs
+Standards-Version: 4.7.2
+Homepage: https://github.com/gamtiq/weekstart
+Vcs-Git: https://salsa.debian.org/js-team/node-weekstart.git
+Vcs-Browser: https://salsa.debian.org/js-team/node-weekstart
+Rules-Requires-Root: no
+
+Package: node-weekstart
+Architecture: all
+Depends:
+ ${misc:Depends}
+ , 
+Description: FIX_ME write the Debian package description
+ Write the short and long descriptions for the Debian package as
+ explained in the Developer's Reference, §6.2.1 – §6.2.3.
+ .
+ You can start with the short upstream package description,
+ “Library to get first day of week.”.
+ .
+ Be aware that most upstream package descriptions are not written to
+ conform with Debian package guidelines. You need to explain the role
+ of this package for a Debian audience.
+ .
+ Node.js is an event-based server-side JavaScript engine.

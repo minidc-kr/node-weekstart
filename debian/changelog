@@ -1,0 +1,5 @@
+node-weekstart (2.0.0-1) UNRELEASED; urgency=medium
+
+  * Initial release (Closes: #nnnn)
+
+ -- Jongmin Kim <jmkim@debian.org>  Sun, 23 Nov 2025 18:29:30 +0900
